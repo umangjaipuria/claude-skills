@@ -50,7 +50,7 @@ permission prompts `$(...)` draws (same reason codex-code-review splits its step
 
 ```bash
 codex exec \
-  -m gpt-6.1-sol \
+  -m gpt-6.3-astra \
   -c 'model_reasoning_effort="high"' \
   -s workspace-write \
   -C <repo> \
@@ -83,7 +83,7 @@ not a verdict.
 
 (`grep` exits 1 when there are no matches; that's the good case, not a command failure.)
 
-If an `ERROR` names `code-mode host`, the install is broken, not the task: `gpt-5.6-*` routes shell
+If an `ERROR` names `code-mode host`, the install is broken, not the task: Codex routes shell
 commands through a `codex-code-mode-host` binary that must sit beside `codex`. Some packagings omit
 it — the Homebrew cask ships only `codex` itself. Reinstall via `https://chatgpt.com/codex/install.sh`,
 which installs both and verifies the pair. Whatever that run reported is fiction; re-run it.
@@ -122,7 +122,7 @@ don't retry — auth or config needs a human.
 
 Flags:
 
-- `-m gpt-6.1-sol` — pinned deliberately. Without it you inherit `~/.codex/config.toml`, which the
+- `-m gpt-6.3-astra` — pinned deliberately. Without it you inherit `~/.codex/config.toml`, which the
   Codex desktop app rewrites when you switch models. Pinned = reproducible.
 - `-c 'model_reasoning_effort="high"'` — also pinned; otherwise config.toml governs. Ladder:
   `medium` mechanical, `high` default, `xhigh` gnarly bugs, `max` last resort. Skip `ultra` — it
@@ -204,7 +204,7 @@ via `-c`:
 
 ```bash
 (cd <repo> && codex exec resume <SESSION_ID> \
-  -m gpt-6.1-sol \
+  -m gpt-6.3-astra \
   -c 'model_reasoning_effort="high"' \
   -c 'sandbox_mode="workspace-write"' \
   -o <scratch>/codex-<task>.fix.out.md \
