@@ -6,6 +6,7 @@ A collection of skills for [Claude Code](https://claude.ai/product/claude-code) 
 
 | Skill | Description |
 |---|---|
+| [agy-code-review](./agy-code-review) | Get a second-opinion code review from Google Antigravity CLI |
 | [codex-code-review](./codex-code-review) | Get a second-opinion code review from OpenAI Codex CLI |
 | [domain-brainstorm](./domain-brainstorm) | Brainstorm domain names and check availability in real time |
 | [no-use-effect](./no-use-effect) | Avoid useEffect in React — use derived state, event handlers, and data-fetching libraries instead |
